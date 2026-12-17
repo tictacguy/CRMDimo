@@ -7,7 +7,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 
-export const REPO = 'tictacguy/crm-dimo';
+export const REPO = 'tictacguy/CRMDimo';
 export const BRANCH = 'main';
 /** Percorsi (alla radice del repo) che compongono l'app eseguita nel container. */
 export const TRACKED = ['server', 'public', 'package.json', 'package-lock.json'];

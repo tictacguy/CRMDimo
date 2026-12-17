@@ -3,7 +3,7 @@ import { html, useState, useEffect } from '/vendor/preact.js';
 import { Icon, toast, fdate } from './ui.js';
 import { api } from './store.js';
 
-const REPO_URL = 'https://github.com/tictacguy/crm-dimo';
+const REPO_URL = 'https://github.com/tictacguy/CRMDimo';
 let status = null;
 let phase = null; // null | 'download' | 'riavvio'
 const subs = new Set();
