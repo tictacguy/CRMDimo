@@ -1,4 +1,5 @@
 # Codice sempre con fine riga LF: gli hash usati dall'auto-aggiornamento restano identici anche su Windows.
 * text=auto eol=lf
-*.bat text eol=crlf
+# I .bat restano salvati con CRLF, come servono a Windows: git non li converte.
+*.bat -text
 *.xlsx binary
